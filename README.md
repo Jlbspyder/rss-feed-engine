@@ -34,7 +34,6 @@ This project fetches RSS/XML feeds from multiple sources, parses and normalizes 
 Clone the repository:
 
 git clone https://github.com/your-username/rss-feed-engine.git
-```
 
 Install dependencies:
 
