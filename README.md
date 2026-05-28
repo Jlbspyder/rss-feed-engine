@@ -28,33 +28,11 @@ This project fetches RSS/XML feeds from multiple sources, parses and normalizes 
 * RSS Parser
 * Jest
 
----
-
-## Project Structure
-
-rss-feed-engine/
-│
-├── src/
-│   ├── cache/
-│   ├── core/
-│   ├── routes/
-│   ├── sources/
-│   ├── app.js
-│   └── server.js
-│
-├── tests/
-│
-├── package.json
-└── README.md
-```
-
----
 
 ## Installation
 
 Clone the repository:
 
-```bash
 git clone https://github.com/your-username/rss-feed-engine.git
 ```
 
